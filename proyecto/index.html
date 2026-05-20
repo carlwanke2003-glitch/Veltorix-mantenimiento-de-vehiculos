@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Veltorix</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+
+    <!-- Meta tags SEO -->
+    <meta name="description" content="Veltorix ofrece mantenimiento preventivo y correctivo premium para autos y motos. Escáner computarizado, mecánica especializada y un equipo experto de ingenieros.">
+    <meta name="keywords" content="taller mecanico, mantenimiento de vehiculos, diagnostico computarizado, reparacion de motores, suspension, frenos, autos, motos">
+    <meta name="author" content="Estudiante DAW - 6to Semestre">
+    
+    <!-- Carga de FontAwesome para Iconos Premium Automotrices -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+    <!-- Hojas de Estilos y Script Principal (Tipo Módulo) -->
+    <link rel="stylesheet" href="css/style.css">
+    <script type="module" src="js/main.js"></script>
+</head>
+<body>
+
+    <!-- CABECERA (HEADER) Y NAVEGACIÓN FIJA -->
+    <header id="main-header">
+        <div class="container navbar">
+            <!-- Logo Corporativo -->
+            <a href="index.html" class="logo" id="brand-logo">
+                <i class="fa-solid fa-gauge-high"></i> Veltorix
+            </a>
+
+            <!-- Menú de Navegación -->
+            <nav id="nav-container">
+                <ul class="nav-menu" id="main-menu">
+                    <li><a href="index.html" class="nav-link active" id="link-home">Inicio</a></li>
+                    <li><a href="servicios.html" class="nav-link" id="link-services">Servicios</a></li>
+                    <li><a href="galeria.html" class="nav-link" id="link-gallery">Galería</a></li>
+                    <li><a href="contacto.html" class="nav-link" id="link-contact">Contacto</a></li>
+                </ul>
+            </nav>
+
+            <!-- Switch de Tema Claro/Oscuro y Botón Hamburguesa -->
+            <div class="theme-switch-container">
+                <button class="theme-toggle-btn" id="theme-toggle" aria-label="Cambiar tema">
+                    <i class="fa-solid fa-moon"></i>
+                    <i class="fa-solid fa-sun"></i>
+                </button>
+            </div>
+
+            <button class="burger-menu" id="menu-toggle" aria-label="Abrir menú de navegación">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- HÉROE CON AUTOMATIC SLIDESHOW -->
+    <section class="hero-section" id="home-hero">
+        <!-- Carrusel de imágenes automáticas -->
+        <div class="hero-slider" id="main-slider">
+            <div class="hero-slide active" style="background-image: url('img/hero_cars.png');"></div>
+            <div class="hero-slide" style="background-image: url('img/taller_mecanico.png');"></div>
+            <div class="hero-slide" style="background-image: url('img/taller_diagnostico.png');"></div>
+        </div>
+        
+        <!-- Capa de filtro de alta tecnología -->
+        <div class="hero-overlay"></div>
+        
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-tag">Mantenimiento Automotriz de Élite</div>
+                <h1 class="hero-title">Tu vehículo merece el <span>mejor mantenimiento</span></h1>
+                <p class="hero-desc">En Veltorix fusionamos ingeniería automotriz avanzada, diagnóstico computarizado y mecánicos certificados para brindar un rendimiento óptimo a tu auto o motocicleta.</p>
+                <div class="hero-btns">
+                    <a href="contacto.html" class="btn btn-primary" id="btn-request-hero">Solicitar Servicio <i class="fa-solid fa-calendar-check"></i></a>
+                    <a href="servicios.html" class="btn btn-secondary" id="btn-explore-hero">Explorar Servicios <i class="fa-solid fa-wrench"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Indicadores interactivos del slider -->
+        <div class="hero-indicators" id="slider-dots">
+            <span class="indicator active" data-slide="0" aria-label="Diapositiva 1"></span>
+            <span class="indicator" data-slide="1" aria-label="Diapositiva 2"></span>
+            <span class="indicator" data-slide="2" aria-label="Diapositiva 3"></span>
+        </div>
+    </section>
+
+    <!-- SECCIÓN PRESENTACIÓN DEL TALLER -->
+    <section class="about-section" id="about-us">
+        <div class="container about-grid">
+            <!-- Imagen con efectos y marcos de acento -->
+            <div class="about-img-box scroll-reveal" id="about-media">
+                <div class="about-img-container">
+                    <img src="img/taller_mecanico.png" alt="Ingenieros mecánicos trabajando en Veltorix">
+                </div>
+                <!-- Insignia flotante de Años de Experiencia -->
+                <div class="about-badge" id="experience-badge">
+                    <i class="fa-solid fa-award"></i>
+                    <div class="about-badge-text">
+                        <h4>10 Años</h4>
+                        <p>De Liderazgo</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Información Corporativa -->
+            <div class="about-info scroll-reveal" id="about-content" style="transition-delay: 0.2s;">
+                <span class="section-subtitle">Presentación del Taller</span>
+                <h3 class="text-accent-red">Ingeniería Automotriz de Clase Mundial</h3>
+                <p>Veltorix nació como un taller boutique dedicado a la optimización vehicular. Hoy en día somos el centro de diagnóstico por computadora y mantenimiento integral de referencia en la región.</p>
+                <p>Nuestra filosofía se basa en la transparencia digital: te proporcionamos un reporte escaneado en tiempo real del estado de tu vehículo antes de realizar cualquier intervención mecánica, garantizando confianza absoluta.</p>
+                
+                <!-- Cuadrícula interactiva de características destacadas -->
+                <div class="about-features" id="shop-highlights">
+                    <div class="about-feature-item">
+                        <i class="fa-solid fa-circle-check"></i>
+                        <div>
+                            <h5>Herramientas OEM</h5>
+                            <p>Equipos originales homologados por marcas premium.</p>
+                        </div>
+                    </div>
+                    <div class="about-feature-item">
+                        <i class="fa-solid fa-circle-check"></i>
+                        <div>
+                            <h5>Garantía Escrita</h5>
+                            <p>Seguridad en repuestos originales e intervenciones.</p>
+                        </div>
+                    </div>
+                    <div class="about-feature-item">
+                        <i class="fa-solid fa-circle-check"></i>
+                        <div>
+                            <h5>Taller Sustentable</h5>
+                            <p>Reciclaje responsable de aceites, refrigerantes y baterías.</p>
+                        </div>
+                    </div>
+                    <div class="about-feature-item">
+                        <i class="fa-solid fa-circle-check"></i>
+                        <div>
+                            <h5>Soporte 24/7</h5>
+                            <p>Atención inmediata y auxilio mecánico para clientes VIP.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <a href="contacto.html" class="btn btn-primary" id="btn-about-contact">Agenda una Cita <i class="fa-solid fa-angles-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- TARJETAS DE SERVICIOS DESTACADOS -->
+    <section class="featured-services" id="featured-services-section">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <span class="section-subtitle">Lo que Hacemos</span>
+                <h2 class="section-title">Servicios <span>Destacados</span></h2>
+                <p class="section-desc">Especialistas en cuidado preventivo e intervenciones complejas de alto rendimiento para garantizar seguridad en carretera.</p>
+            </div>
+
+            <!-- Grilla de tarjetas destacadas con HTML5 <article> -->
+            <div class="services-grid" id="services-summary-grid">
+                <!-- Tarjeta 1: Diagnóstico Computarizado -->
+                <article class="glass-card service-card scroll-reveal" id="feat-card-diag">
+                    <div class="service-icon-box">
+                        <i class="fa-solid fa-laptop-code"></i>
+                    </div>
+                    <h3 class="service-title">Diagnóstico por Computadora</h3>
+                    <p class="service-desc">Escaneo profundo de la ECU (unidad de control electrónica) para detectar códigos de error latentes con software original multimarca.</p>
+                    <a href="servicios.html#servicio-diagnostico" class="service-link">Leer más <i class="fa-solid fa-arrow-right"></i></a>
+                </article>
+
+                <!-- Tarjeta 2: Reparación de Motor -->
+                <article class="glass-card service-card scroll-reveal" id="feat-card-engine" style="transition-delay: 0.15s;">
+                    <div class="service-icon-box">
+                        <i class="fa-solid fa-gears"></i>
+                    </div>
+                    <h3 class="service-title">Reparación de Motores</h3>
+                    <p class="service-desc">Desde afinaciones mayores y reconstrucción de culatas hasta ajustes completos con precisión de torque especificada por fabricante.</p>
+                    <a href="servicios.html#servicio-motor" class="service-link">Leer más <i class="fa-solid fa-arrow-right"></i></a>
+                </article>
+
+                <!-- Tarjeta 3: Sistema de Frenos -->
+                <article class="glass-card service-card scroll-reveal" id="feat-card-brakes" style="transition-delay: 0.3s;">
+                    <div class="service-icon-box">
+                        <i class="fa-solid fa-disc-brake"></i>
+                    </div>
+                    <h3 class="service-title">Sistemas de Frenos</h3>
+                    <p class="service-desc">Rectificación de discos, reemplazo de pastillas cerámicas de alto desempeño y purgado digital del sistema hidráulico ABS.</p>
+                    <a href="servicios.html#servicio-frenos" class="service-link">Leer más <i class="fa-solid fa-arrow-right"></i></a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ESTADÍSTICAS ANIMADAS -->
+    <section class="stats-section" id="counters-stats">
+        <div class="container stats-grid" id="stats-dashboard">
+            <!-- Estadística 1: Vehículos Reparados -->
+            <div class="stat-item scroll-reveal" id="stat-item-repairs">
+                <i class="fa-solid fa-car-on-rack stat-icon"></i>
+                <div class="stat-number" id="stat-repairs" data-target="500">0</div>
+                <div class="stat-title">Vehículos Reparados</div>
+            </div>
+
+            <!-- Estadística 2: Años Experiencia -->
+            <div class="stat-item scroll-reveal" id="stat-item-exp" style="transition-delay: 0.2s;">
+                <i class="fa-solid fa-calendar-check stat-icon"></i>
+                <div class="stat-number" id="stat-experience" data-target="10">0</div>
+                <div class="stat-title">Años de Experiencia</div>
+            </div>
+
+            <!-- Estadística 3: Porcentaje Satisfacción -->
+            <div class="stat-item scroll-reveal" id="stat-item-sat" style="transition-delay: 0.4s;">
+                <i class="fa-solid fa-heart-pulse stat-icon"></i>
+                <div class="stat-number" id="stat-satisfaction" data-target="98">0</div>
+                <div class="stat-title">Satisfacción del Cliente</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BOTÓN VOLVER ARRIBA -->
+    <button class="back-to-top-btn" id="back-to-top" aria-label="Volver arriba">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- PIE DE PÁGINA PROFESIONAL -->
+    <footer id="main-footer">
+        <div class="container footer-top">
+            <!-- Columna Logo e Info -->
+            <div class="footer-logo-col" id="foot-col-brand">
+                <a href="index.html" class="logo">
+                    <i class="fa-solid fa-gauge-high"></i> Veltorix
+                </a>
+                <p>Ingeniería y mantenimiento automotriz premium bajo la visión e innovación tecnológica de vanguardia. Cuidamos cada detalle de tu vehículo.</p>
+                <div class="social-links" id="foot-socials">
+                    <a href="https://facebook.com" target="_blank" class="social-icon" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://instagram.com" target="_blank" class="social-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://youtube.com" target="_blank" class="social-icon" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <!-- Mapa del Sitio -->
+            <div class="footer-col" id="foot-col-links">
+                <h4>Mapa del Sitio</h4>
+                <ul class="footer-links-list">
+                    <li><a href="index.html"><i class="fa-solid fa-angle-right"></i> Inicio</a></li>
+                    <li><a href="servicios.html"><i class="fa-solid fa-angle-right"></i> Servicios</a></li>
+                    <li><a href="galeria.html"><i class="fa-solid fa-angle-right"></i> Galería</a></li>
+                    <li><a href="contacto.html"><i class="fa-solid fa-angle-right"></i> Contacto</a></li>
+                </ul>
+            </div>
+
+            <!-- Enlaces Especiales -->
+            <div class="footer-col" id="foot-col-support">
+                <h4>Soporte</h4>
+                <ul class="footer-links-list">
+                    <li><a href="servicios.html#faq-section"><i class="fa-solid fa-angle-right"></i> Preguntas Frecuentes</a></li>
+                    <li><a href="contacto.html#contact-hours-card"><i class="fa-solid fa-angle-right"></i> Horarios de Atención</a></li>
+                    <li><a href="index.html#about-us"><i class="fa-solid fa-angle-right"></i> Sobre Nosotros</a></li>
+                    <li><a href="contacto.html"><i class="fa-solid fa-angle-right"></i> Citas Online</a></li>
+                </ul>
+            </div>
+
+            <!-- Datos de Contacto Directo -->
+            <div class="footer-col" id="foot-col-contact">
+                <h4>Contacto Directo</h4>
+                <div class="footer-contact-info-list">
+                    <div class="footer-contact-item">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <div>
+                            <h5>Dirección</h5>
+                            <p>Av. 9 de Octubre, Guayaquil, Ecuador</p>
+                        </div>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fa-solid fa-phone"></i>
+                        <div>
+                            <h5>Línea Directa</h5>
+                            <p>+593 98 302 3623</p>
+                        </div>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fa-solid fa-envelope"></i>
+                        <div>
+                            <h5>Correo Electrónico</h5>
+                            <p>soporte@veltorix.com</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Derechos y Crédito Académico -->
+        <div class="container footer-bottom">
+            <p>&copy; 2026 Veltorix. Todos los derechos reservados. | Proyecto Académico de DAW - 6to Semestre.</p>
+            <div class="footer-bottom-links">
+                <a href="#about-us">Términos de Servicio</a>
+                <a href="#about-us">Políticas de Privacidad</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
